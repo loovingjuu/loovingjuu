@@ -28,19 +28,19 @@
 
 ```typescript
 const justin = {
-    role: "Student Backend Developer",
+    role: "Software Engineering Student",
     location: "Indonesia 🇮d",
 
     building: [
         "portofolio",
-        "coming soon"
+        "personal projects"
     ],
 
     learning: [
         "Backend Development",
         "REST API Development",
         "UI/UX Design",
-        "-"
+        "MySQL"
     ],
 
     tech: {
