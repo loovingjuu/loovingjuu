@@ -119,53 +119,7 @@ const justin = {
 
 ---
 
-//# 🚀 Featured Projects
 
-//<table>
-//<tr>
-//<td width="50%">
-
-//### 🖥️ Portfolio V3
-
-//A personal portfolio built around an editorial-style experience instead of another /generic developer template.
-
-//**React · Vite · Tailwind · Node.js · Express · MySQL**
-
-//</td>
-
-//<td width="50%">
-
-//### 💌 Little Things
-
-//A personal interactive web experience built around memories, details, and meaningful interactions.
-
-//**React · Vite · Motion · JavaScript**
-
-//</td>
-//</tr>
-
-//<tr>
-//<td width="50%">
-
-//### 🤖 Terminal AI
-//
-//An experiment exploring local AI, terminal workflows, and how LLM-powered tools work under the hood.
-
-//**Python · Ollama · CLI**
-
-//</td>
-
-//<td width="50%">
-
-//### 🧪 More Experiments
-
-//small projects, experiments, redesigns, and questionable ideas that somehow became code.
-
-//**JavaScript · React · Python**
-
-//</td>
-//</tr>
-//</table>
 
 ---
 
@@ -284,7 +238,6 @@ const justin = {
 
 ### Thanks for visiting.
 
-**Still learning. Still building. Still breaking shit.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b3b3b,100:111111&height=120&section=footer" />
 
