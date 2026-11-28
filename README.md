@@ -220,35 +220,63 @@ Small projects, experiments, redesigns, and questionable ideas that somehow beca
 
 ---
 
-<h2 align="center">🏆 GitHub Trophies</h2>
+# 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=loovingjuu&theme=flat&no-frame=true&no-bg=true&column=4" />
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=loovingjuu&theme=flat&no-frame=true&no-bg=true&margin-w=8&column=4"
+    alt="GitHub Trophies"
+  />
 </p>
 
 ---
 
-# 🌐 Connect
+## 🌐 Connect with Me
 
 <p align="center">
-
-<a href="https://github.com/loovingjuu">
-  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
+  <a href="https://www.linkedin.com/in/justin-ohio-6080b13a5">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-1C1D21?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5" width="170" height="30" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/j.xqii">
+    <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-1C1D21?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F" width="170" height="30" alt="Instagram" />
+  </a>
+  &nbsp;
+  <a href="https://discord.gg/2E8NAdjVXz">
+    <img src="https://img.shields.io/badge/DISCORD-JOIN-1C1D21?style=for-the-badge&logo=discord&logoColor=white&labelColor=5865F2" width="170" height="30" alt="Discord" />
+  </a>
+  &nbsp;
+  <a href="mailto:ohiojustin0@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-EMAIL-1C1D21?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" width="170" height="30" alt="Gmail" />
+  </a>
 </p>
 
 ---
 
-# 🧩 Currently
+## 📋 GitHub Profile Summary
 
-```txt
-Status      : Learning & Building
-Editor      : VS Code
-Stack       : React / Node.js / MySQL
-Environment : Windows
-Mindset     : Keep building.
-```
+<p align="center">
+  <img height="32" src="https://komarev.com/ghpvc/?username=Sairaj2033&label=PROFILE+VIEWS&style=for-the-badge&labelColor=181717&color=8B5CF6"/>
+</p>
+
+<br>
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=github&logoColor=white&label=REPOSITORIES&labelColor=181717&color=F43F5E&query=public_repos&url=https://api.github.com/users/sairaj-p-patil"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/github/followers/sairaj-p-patil?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&labelColor=181717&color=38BDF8"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/github/stars/sairaj-p-patil?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=white&label=STARS&labelColor=181717&color=22C55E"/>
+</p>
+
+<p align="center">
+  ⭐ <b>Connect with <a href="https://github.com/Sairaj2033">Sairaj Patil</a></b> ⭐
+</p>
+
+<p align="center">
+  <i>"Turning ideas into intelligent solutions, one commit at a time!"</i> 🚀
+</p>
 
 ---
 
