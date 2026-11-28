@@ -225,7 +225,7 @@ const justin = {
 </p>
 
 <p align="center">
-  ⭐ <b>Connect with <a href="https://github.com/Sairaj2033">Sairaj Patil</a></b> ⭐
+  ⭐ <b>Connect with <a href="https://github.com/loovingjuu">justin</a></b> ⭐
 </p>
 
 <p align="center">
