@@ -16,25 +16,24 @@
 
 ---
 
-# Hey, I'm Jun. 👋
+## 👋 About Me
 
-I'm a student developer from **Indonesia** who likes turning random ideas into actual things.
-
-Currently learning how to build better web applications, design cleaner interfaces, and understand what's happening behind the screen instead of blindly copying tutorials.
+<table>
+<tr>
+<td width="55%" valign="top">
 
 ```js
 const jun = {
   role: "Student Developer",
   location: "Indonesia 🇮🇩",
 
-  focus: [
-    "Web Development",
-    "Full Stack Development",
-    "Creative UI",
-    "AI Experiments"
+  building: [
+    "Web Applications",
+    "Full Stack Projects",
+    "Creative Web Experiences"
   ],
 
-  currentlyLearning: [
+  learning: [
     "React",
     "Node.js",
     "Express",
@@ -43,9 +42,39 @@ const jun = {
     "Local LLMs"
   ],
 
+  tech: {
+    frontend: ["React", "Vite", "Tailwind"],
+    backend: ["Node.js", "Express"],
+    database: ["MySQL"],
+    tools: ["Git", "GitHub", "VS Code"]
+  },
+
   philosophy: "build → break → learn → rebuild"
 };
 ```
+
+<br>
+
+> *"The best way to learn is to build something you actually care about."*
+
+<p align="right">
+  — Jun
+</p>
+
+</td>
+
+<td width="45%" valign="middle">
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/loovingjuu/loovingjuu/main/assets/about-me.png"
+    width="100%"
+  />
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
