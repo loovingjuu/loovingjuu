@@ -68,7 +68,7 @@ const justin = {
 
 ---
 
-## ⚡ What I'm Up To
+<!--## ⚡ What I'm Up To
 
 <table>
 <tr>
@@ -95,7 +95,7 @@ const justin = {
 
 </td>
 </tr>
-</table>
+</table>-->
 
 ---
 
