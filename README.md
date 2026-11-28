@@ -1,7 +1,9 @@
 <!-- HEADER -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:3b3b3b&height=220&section=header&text=JUN&fontSize=70&fontColor=ffffff&fontAlignY=35&desc=Student%20Developer%20%2F%2F%20Building%20Things&descAlignY=55&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:3b3b3b&height=220&section=header&text=JUN&fontSize=70&fontColor=ffffff&fontAlignY=35&desc=Student%20Developer%20%2F%2F%20Building%20Things&descAlignY=55&descSize=18" 
+  width="100%"
+  />
 </p>
 
 <p align="center">
