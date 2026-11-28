@@ -25,27 +25,27 @@
 
 
 ```typescript
-const sairaj = {
+const justin = {
     role: "AI & Data Science Undergrad'28",
-    location: "India 🇮🇳",
+    location: "Indonesia 🇮d",
 
     building: [
-        "AI & ML Systems",
-        "Full Stack Projects"
+        "portofolio",
+        "coming soon"
     ],
 
     learning: [
-        "Machine Learning",
-        "Advanced MERN",
-        "DSA",
-        "System Design"
+        "Backend Development",
+        "REST API Development",
+        "UI/UX Design",
+        "-"
     ],
 
     tech: {
-        frontend: ["React", "Next.js", "Tailwind"],
+        frontend: ["React", "vite", "Tailwind", "javascript"],
         backend: ["Node.js", "Express"],
-        ai: ["TensorFlow", "Scikit-learn"],
-        database: ["MongoDB", "MySQL"]
+        database: ["MySQL"],
+        tools: ["Git", "GitHub", "VS Code", "Figma"]
     }
 };
 ```
