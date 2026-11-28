@@ -16,61 +16,49 @@
 
 ---
 
-## 👋 About Me
+## 🎯 About Me
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="58%" valign="top">
 
-```js
-const jun = {
-  role: "Student Developer",
-  location: "Indonesia 🇮🇩",
 
-  building: [
-    "Web Applications",
-    "Full Stack Projects",
-    "Creative Web Experiences"
-  ],
 
-  learning: [
-    "React",
-    "Node.js",
-    "Express",
-    "MySQL",
-    "Python",
-    "Local LLMs"
-  ],
+```typescript
+const sairaj = {
+    role: "AI & Data Science Undergrad'28",
+    location: "India 🇮🇳",
 
-  tech: {
-    frontend: ["React", "Vite", "Tailwind"],
-    backend: ["Node.js", "Express"],
-    database: ["MySQL"],
-    tools: ["Git", "GitHub", "VS Code"]
-  },
+    building: [
+        "AI & ML Systems",
+        "Full Stack Projects"
+    ],
 
-  philosophy: "build → break → learn → rebuild"
+    learning: [
+        "Machine Learning",
+        "Advanced MERN",
+        "DSA",
+        "System Design"
+    ],
+
+    tech: {
+        frontend: ["React", "Next.js", "Tailwind"],
+        backend: ["Node.js", "Express"],
+        ai: ["TensorFlow", "Scikit-learn"],
+        database: ["MongoDB", "MySQL"]
+    }
 };
 ```
 
 <br>
 
-> *"The best way to learn is to build something you actually care about."*
-
-<p align="right">
-  — Jun
-</p>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
 
 </td>
 
-<td width="45%" valign="middle">
+<td width="42%" align="center">
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/loovingjuu/loovingjuu/main/assets/about-me.png"
-    width="100%"
-  />
-</p>
+<img src="https://64.media.tumblr.com/fe4f5cf2401ff266b34ef82791f11734/7e66e38f766b84c0-8a/s500x750/be2e2aca769f0a671dd8e32d55cae58f12e82460.gif" width="360"/>
 
 </td>
 </tr>
