@@ -119,53 +119,53 @@ const justin = {
 
 ---
 
-# 🚀 Featured Projects
+//# 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
+//<table>
+//<tr>
+//<td width="50%">
 
-### 🖥️ Portfolio V3
+//### 🖥️ Portfolio V3
 
-A personal portfolio built around an editorial-style experience instead of another generic developer template.
+//A personal portfolio built around an editorial-style experience instead of another /generic developer template.
 
-**React · Vite · Tailwind · Node.js · Express · MySQL**
+//**React · Vite · Tailwind · Node.js · Express · MySQL**
 
-</td>
+//</td>
 
-<td width="50%">
+//<td width="50%">
 
-### 💌 Little Things
+//### 💌 Little Things
 
-A personal interactive web experience built around memories, details, and meaningful interactions.
+//A personal interactive web experience built around memories, details, and meaningful interactions.
 
-**React · Vite · Motion · JavaScript**
+//**React · Vite · Motion · JavaScript**
 
-</td>
-</tr>
+//</td>
+//</tr>
 
-<tr>
-<td width="50%">
+//<tr>
+//<td width="50%">
 
-### 🤖 Terminal AI
+//### 🤖 Terminal AI
+//
+//An experiment exploring local AI, terminal workflows, and how LLM-powered tools work under the hood.
 
-An experiment exploring local AI, terminal workflows, and how LLM-powered tools work under the hood.
+//**Python · Ollama · CLI**
 
-**Python · Ollama · CLI**
+//</td>
 
-</td>
+//<td width="50%">
 
-<td width="50%">
+//### 🧪 More Experiments
 
-### 🧪 More Experiments
+//small projects, experiments, redesigns, and questionable ideas that somehow became code.
 
-Small projects, experiments, redesigns, and questionable ideas that somehow became code.
+//**JavaScript · React · Python**
 
-**JavaScript · React · Python**
-
-</td>
-</tr>
-</table>
+//</td>
+//</tr>
+//</table>
 
 ---
 
