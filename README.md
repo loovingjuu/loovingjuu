@@ -1,0 +1,223 @@
+<!-- HEADER -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:3b3b3b&height=220&section=header&text=JUN&fontSize=70&fontColor=ffffff&fontAlignY=35&desc=Student%20Developer%20%2F%2F%20Building%20Things&descAlignY=55&descSize=18" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/loovingjuu">
+    <img src="https://img.shields.io/github/followers/loovingjuu?label=Followers&style=flat-square" />
+  </a>
+  <a href="https://github.com/loovingjuu?tab=repositories">
+    <img src="https://img.shields.io/github/stars/loovingjuu?label=Stars&style=flat-square" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=loovingjuu&style=flat-square&label=Profile%20Views" />
+</p>
+
+---
+
+# Hey, I'm Jun. 👋
+
+I'm a student developer from **Indonesia** who likes turning random ideas into actual things.
+
+Currently learning how to build better web applications, design cleaner interfaces, and understand what's happening behind the screen instead of blindly copying tutorials.
+
+```js
+const jun = {
+  role: "Student Developer",
+  location: "Indonesia 🇮🇩",
+
+  focus: [
+    "Web Development",
+    "Full Stack Development",
+    "Creative UI",
+    "AI Experiments"
+  ],
+
+  currentlyLearning: [
+    "React",
+    "Node.js",
+    "Express",
+    "MySQL",
+    "Python",
+    "Local LLMs"
+  ],
+
+  philosophy: "build → break → learn → rebuild"
+};
+```
+
+---
+
+## ⚡ What I'm Up To
+
+<table>
+<tr>
+<td width="50%">
+
+### 💻 Building
+
+- Personal portfolio
+- Interactive web experiences
+- Full-stack applications
+- Small experiments & random ideas
+
+</td>
+
+<td width="50%">
+
+### 🧠 Learning
+
+- React ecosystem
+- Backend architecture
+- REST APIs
+- Database design
+- Local AI / LLM workflows
+
+</td>
+</tr>
+</table>
+
+---
+
+# 🛠️ Tech Arsenal
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind" />
+</p>
+
+### Backend & Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mysql" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,python" />
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🖥️ Portfolio V3
+
+A personal portfolio built around an editorial-style experience instead of another generic developer template.
+
+**React · Vite · Tailwind · Node.js · Express · MySQL**
+
+</td>
+
+<td width="50%">
+
+### 💌 Little Things
+
+A personal interactive web experience built around memories, details, and meaningful interactions.
+
+**React · Vite · Motion · JavaScript**
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🤖 Terminal AI
+
+An experiment exploring local AI, terminal workflows, and how LLM-powered tools work under the hood.
+
+**Python · Ollama · CLI**
+
+</td>
+
+<td width="50%">
+
+### 🧪 More Experiments
+
+Small projects, experiments, redesigns, and questionable ideas that somehow became code.
+
+**JavaScript · React · Python**
+
+</td>
+</tr>
+</table>
+
+---
+
+# 📊 GitHub Analytics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=loovingjuu&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=loovingjuu&layout=compact&hide_border=true&theme=transparent" />
+
+</p>
+
+---
+
+# 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=loovingjuu&bg_color=ffffff&color=111111&line=111111&point=111111&area=true&hide_border=true" />
+</p>
+
+---
+
+# 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/loovingjuu/loovingjuu/output/github-contribution-grid-snake.svg" />
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=loovingjuu&theme=flat&no-frame=true&no-bg=true&margin-w=8&column=4" />
+</p>
+
+---
+
+# 🌐 Connect
+
+<p align="center">
+
+<a href="https://github.com/loovingjuu">
+  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</p>
+
+---
+
+# 🧩 Currently
+
+```txt
+Status      : Learning & Building
+Editor      : VS Code
+Stack       : React / Node.js / MySQL
+Environment : Windows
+Mindset     : Keep building.
+```
+
+---
+
+<p align="center">
+
+### Thanks for visiting.
+
+**Still learning. Still building. Still breaking shit.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b3b3b,100:111111&height=120&section=footer" />
+
+</p>
