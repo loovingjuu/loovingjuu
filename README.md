@@ -1,13 +1,9 @@
-
-
 <!-- HEADER -->
 
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:3b3b3b&height=220&section=header&text=JUN&fontSize=70&fontColor=ffffff&fontAlignY=48"
-    width="100%"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:3b3b3b&height=220&section=header&text=JUN&fontSize=70&fontColor=ffffff&fontAlignY=35&desc="/>
 </p>
+
 
 <p align="center">
   <a href="https://github.com/loovingjuu">
