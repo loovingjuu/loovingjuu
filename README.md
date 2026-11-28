@@ -220,13 +220,10 @@ Small projects, experiments, redesigns, and questionable ideas that somehow beca
 
 ---
 
-# 🏆 GitHub Trophies
+<h2 align="center">🏆 GitHub Trophies</h2>
 
 <p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=loovingjuu&theme=flat&no-frame=true&no-bg=true&margin-w=8&column=4"
-    alt="GitHub Trophies"
-  />
+  <img src="https://github-profile-trophy.vercel.app/?username=loovingjuu&theme=flat&no-frame=true&no-bg=true&column=4" />
 </p>
 
 ---
