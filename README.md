@@ -53,7 +53,7 @@ const justin = {
 
 <br>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=go%20for%20someone%20who%20is%20pround%20to%20have%20you&author=frank%20ocean"/>
 
 </td>
 
