@@ -164,10 +164,13 @@ Small projects, experiments, redesigns, and questionable ideas that somehow beca
 
 ---
 
-# 📈 Contribution Activity
+# 🗓️ Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=loovingjuu&bg_color=ffffff&color=111111&line=111111&point=111111&area=true&hide_border=true" />
+  <img
+    src="https://github.pumbas.net/api/contributions/loovingjuu"
+    alt="GitHub Contribution Calendar"
+  />
 </p>
 
 ---
@@ -175,7 +178,10 @@ Small projects, experiments, redesigns, and questionable ideas that somehow beca
 # 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/loovingjuu/loovingjuu/output/github-contribution-grid-snake.svg" />
+  <img
+    src="https://raw.githubusercontent.com/loovingjuu/loovingjuu/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Snake"
+  />
 </p>
 
 ---
@@ -183,7 +189,10 @@ Small projects, experiments, redesigns, and questionable ideas that somehow beca
 # 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=loovingjuu&theme=flat&no-frame=true&no-bg=true&margin-w=8&column=4" />
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=loovingjuu&theme=flat&no-frame=true&no-bg=true&margin-w=8&column=4"
+    alt="GitHub Trophies"
+  />
 </p>
 
 ---
